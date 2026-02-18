@@ -1,29 +1,42 @@
-# Convertidor-a-ejecutable
+# ⚙️ Convertidor a Ejecutable
 
-Proyecto para convertir scripts en archivos ejecutables.
+Proyecto para convertir scripts en archivos ejecutables desarrollado por **Isaac Esteban Haro Torres**.
 
-## Descripción
+---
+
+## 📝 Descripción
 
 Herramienta que permite convertir código fuente en archivos ejecutables para distribución.
 
-## Características
+---
+
+## ✨ Características
 
 - Conversión de scripts a ejecutables
 - Soporte para múltiples lenguajes de programación
 - Generación automática de archivos de instalación
 
-## Stack Tecnológico
+---
+
+## 🛠️ Stack Tecnológico
 
 - Python
 - PyInstaller
 - Node.js
 
-## Autor
+---
 
-🧑‍💻 **Isaac Haro**
+## 👨‍💻 Desarrollado por Isaac Esteban Haro Torres
 
-Ingeniero en Sistemas · Full Stack · Automatización · Data
+**Ingeniero en Sistemas · Full Stack · Automatización · Data**
 
-## Licencia
+- 📧 Email: zackharo1@gmail.com
+- 📱 WhatsApp: 098805517
+- 💻 GitHub: https://github.com/ieharo1
+- 🌐 Portafolio: https://ieharo1.github.io/portafolio-isaac.haro/
 
-MIT — contribuciones bienvenidas 🚀
+---
+
+## 📄 Licencia
+
+© 2026 Isaac Esteban Haro Torres - Todos los derechos reservados.
