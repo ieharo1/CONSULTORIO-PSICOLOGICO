@@ -1,51 +1,153 @@
-# Consultorio Psicológico
+# 🧠 Consultorio Psicológico
 
-Proyecto desarrollado por **Isaac Esteban Haro Torres**.
+Sistema completo para la gestión de consultorios psicológicos.
 
 ---
 
 ## 📝 Descripción
 
-Plataforma completa para la gestión de consultorios psicológicos, permitiendo el registro de pacientes, sesiones terapéuticas, evaluaciones psicológicas, diagnósticos, tratamientos y seguimiento del progreso emocional.
+Plataforma profesional para la administración integral de consultorios psicológicos. Gestiona pacientes, sesiones, evaluaciones, diagnósticos, tratamientos y notas clínicas.
+
+### ¿Qué hace este proyecto?
+
+- **Gestión de Pacientes**: Registro completo de pacientes
+- **Sesiones**: Agenda y registro detallado de sesiones terapéuticas
+- **Evaluaciones**: Evaluaciones psicológicas
+- **Diagnósticos**: Registros con código CIE
+- **Tratamientos**: Seguimiento de tratamientos terapéuticos
+- **Notas Clínicas**: Notas públicas y privadas del terapeuta
+- **Gráficas de Evolución**: Gráficas de progreso emocional
+- **Dashboard**: Sesiones por semana, pacientes activos
 
 ---
 
-## ✨ Características
+## ✨ Características Principales
 
-- Registro y gestión de pacientes
-- Agenda de sesiones terapéuticas
-- Notas públicas y privadas del terapeuta
-- Evaluaciones psicológicas
-- Diagnósticos con código CIE
-- Tratamientos terapéuticos
-- Dashboard con métricas
-- Panel administrativo moderno con Bootstrap 5
+| Característica | Descripción |
+|----------------|-------------|
+| 👥 **Gestión de Pacientes** | Registro completo con historial |
+| 📅 **Sesiones** | Agenda y registro detallado |
+| 📋 **Evaluaciones** | Evaluaciones psicológicas |
+| 🩺 **Diagnósticos** | Códigos CIE |
+| 💊 **Tratamientos** | Seguimiento terapéutico |
+| 📝 **Notas Clínicas** | Notas públicas y privadas |
+| 📈 **Gráficas** | Evolución emocional |
+| 📊 **Dashboard** | Métricas en tiempo real |
 
 ---
 
 ## 🛠️ Stack Tecnológico
 
-* PHP 8.2+
-* Laravel 11
-* Livewire 3
-* Bootstrap 5
-* Docker
-* MySQL 8.0
+- **Backend**: PHP 8.3, Laravel 11, Livewire 3
+- **Frontend**: HTML5, CSS3, Bootstrap 5, JavaScript Vanilla
+- **Base de datos**: MySQL/MariaDB
 
 ---
 
-## 🚀 Instalación desde cero
+## 🚀 Instalación y Uso
 
-1. Clonar el repositorio
-2. Ejecutar `docker compose up -d --build`
-3. Acceder al contenedor: `docker exec -it psicologo_app bash`
-4. Ejecutar migraciones: `php artisan migrate`
-5. Ejecutar seeders: `php artisan db:seed`
-6. Acceder al sistema en `http://localhost:8000`
+### Requisitos
 
-**Credenciales por defecto:**
-- Email: admin@psicologia.com
-- Password: password
+- PHP 8.2+
+- Composer
+- MySQL/MariaDB
+
+### Instalación
+
+```bash
+# Clonar el repositorio
+git clone <repositorio>
+
+# Instalar dependencias
+composer install
+
+# Copiar archivo de entorno
+cp .env.example .env
+
+# Generar clave de aplicación
+php artisan key:generate
+
+# Ejecutar migraciones
+php artisan migrate
+
+# Poblar base de datos con datos de ejemplo
+php artisan db:seed
+
+# Iniciar servidor
+php artisan serve
+```
+
+### Usar Docker
+
+```bash
+# Construir y levantar contenedores
+docker compose up -d --build
+
+# Ver estado de los contenedores
+docker compose ps
+
+# Acceder al contenedor
+docker compose exec app bash
+
+# Ejecutar migraciones dentro del contenedor
+php artisan migrate
+
+# Poblar base de datos
+php artisan db:seed
+
+# Ver logs
+docker compose logs -f app
+```
+
+### Credenciales por defecto
+
+| Rol | Email | Contraseña |
+|-----|-------|------------|
+| Administrador | admin@psicologia.com | password |
+
+---
+
+## 📁 Estructura del Proyecto
+
+```
+├── app/
+│   ├── Livewire/           # Componentes Livewire
+│   ├── Models/             # Modelos Eloquent
+├── database/
+│   ├── migrations/         # Migraciones
+│   ├── seeders/            # Seeders
+├── resources/views/        # Vistas Blade
+├── docker-compose.yml      # Docker
+└── Dockerfile              # Configuración Docker
+```
+
+---
+
+## 📊 Módulos del Sistema
+
+1. **Dashboard**: Sesiones por semana, pacientes activos, evaluaciones recientes
+2. **Pacientes**: CRUD completo
+3. **Sesiones**: Agenda y registro
+4. **Evaluaciones**: Evaluaciones psicológicas
+5. **Diagnósticos**: Códigos CIE
+6. **Tratamientos**: Seguimiento terapéutico
+7. **Notas**: Notas clínicas públicas y privadas
+
+---
+
+## ⚠️ Requisitos del Sistema
+
+- PHP 8.2 o superior
+- Composer
+- MySQL 8.0 o MariaDB
+
+---
+
+## 📦 Paquetes Utilizados
+
+- `laravel/framework` - Framework Laravel
+- `livewire/livewire` - Componentes reactivos
+- `bootstrap` - Framework CSS
 
 ---
 

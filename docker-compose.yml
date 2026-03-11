@@ -1,45 +1,51 @@
 version: '3.8'
 
 services:
-  app:
-    build:
-      context: .
-      dockerfile: Dockerfile
-    container_name: psicologo_app
-    ports:
-      - "8000:8000"
-    volumes:
-      - .:/var/www
-    depends_on:
-      - mysql
-    environment:
-      - DB_HOST=mysql
-      - DB_PORT=3306
-      - DB_DATABASE=psicologia
-      - DB_USERNAME=root
-      - DB_PASSWORD=root
+    app:
+        build:
+            context: .
+            dockerfile: Dockerfile
+        image: psicologia-app
+        container_name: psicologo_app
+        restart: unless-stopped
+        working_dir: /var/www/html
+        volumes:
+            - ./:/var/www/html
+        networks:
+            - app-network
 
-  nginx:
-    image: nginx:alpine
-    container_name: psicologo_nginx
-    ports:
-      - "8080:80"
-    volumes:
-      - .:/var/www
-      - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf
-    depends_on:
-      - app
+    nginx:
+        image: nginx:alpine
+        container_name: psicologo_nginx
+        restart: unless-stopped
+        ports:
+            - "8002:80"
+        volumes:
+            - ./:/var/www/html
+            - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf
+        depends_on:
+            - app
+        networks:
+            - app-network
 
-  mysql:
-    image: mysql:8.0
-    container_name: psicologo_mysql
-    ports:
-      - "3306:3306"
-    environment:
-      - MYSQL_ROOT_PASSWORD=root
-      - MYSQL_DATABASE=psicologia
-    volumes:
-      - mysql_data:/var/lib/mysql
+    mysql:
+        image: mysql:8.0
+        container_name: psicologo_mysql
+        restart: unless-stopped
+        environment:
+            MYSQL_DATABASE: psicologia_system
+            MYSQL_ROOT_PASSWORD: root
+            MYSQL_PASSWORD: root
+            MYSQL_USER: root
+        volumes:
+            - dbdata:/var/lib/mysql
+        networks:
+            - app-network
+
+networks:
+    app-network:
+        driver: bridge
 
 volumes:
-  mysql_data:
+    dbdata:
+        driver: local
