@@ -1,28 +1,51 @@
-# ⚙️ Convertidor a Ejecutable
+# Consultorio Psicológico
 
-Proyecto para convertir scripts en archivos ejecutables desarrollado por **Isaac Esteban Haro Torres**.
+Proyecto desarrollado por **Isaac Esteban Haro Torres**.
 
 ---
 
 ## 📝 Descripción
 
-Herramienta que permite convertir código fuente en archivos ejecutables para distribución.
+Plataforma completa para la gestión de consultorios psicológicos, permitiendo el registro de pacientes, sesiones terapéuticas, evaluaciones psicológicas, diagnósticos, tratamientos y seguimiento del progreso emocional.
 
 ---
 
 ## ✨ Características
 
-- Conversión de scripts a ejecutables
-- Soporte para múltiples lenguajes de programación
-- Generación automática de archivos de instalación
+- Registro y gestión de pacientes
+- Agenda de sesiones terapéuticas
+- Notas públicas y privadas del terapeuta
+- Evaluaciones psicológicas
+- Diagnósticos con código CIE
+- Tratamientos terapéuticos
+- Dashboard con métricas
+- Panel administrativo moderno con Bootstrap 5
 
 ---
 
 ## 🛠️ Stack Tecnológico
 
-- Python
-- PyInstaller
-- Node.js
+* PHP 8.2+
+* Laravel 11
+* Livewire 3
+* Bootstrap 5
+* Docker
+* MySQL 8.0
+
+---
+
+## 🚀 Instalación desde cero
+
+1. Clonar el repositorio
+2. Ejecutar `docker compose up -d --build`
+3. Acceder al contenedor: `docker exec -it psicologo_app bash`
+4. Ejecutar migraciones: `php artisan migrate`
+5. Ejecutar seeders: `php artisan db:seed`
+6. Acceder al sistema en `http://localhost:8000`
+
+**Credenciales por defecto:**
+- Email: admin@psicologia.com
+- Password: password
 
 ---
 
@@ -36,7 +59,5 @@ Herramienta que permite convertir código fuente en archivos ejecutables para di
 - 🌐 Portafolio: https://ieharo1.github.io/portafolio-isaac.haro/
 
 ---
-
-## 📄 Licencia
 
 © 2026 Isaac Esteban Haro Torres - Todos los derechos reservados.
